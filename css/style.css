@@ -1,0 +1,441 @@
+/* ==========================================================================
+   Iskilden – Økologisk isbutik
+   Ren & nordisk stil — 1:1 fra Figma-designudkastet
+   Palet: cremehvid #FAF7F2 · salviegrøn #7A8B6F · bær-rød #A64B4B · tekst #2E2A26
+   ========================================================================== */
+
+:root {
+  --cream: #FAF7F2;
+  --sage: #7A8B6F;
+  --berry: #A64B4B;
+  --text: #2E2A26;
+  --gray: #6B655D;
+  --white: #FFFFFF;
+  --field: #F2EFE9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1264px;
+  margin: 0 auto;
+  padding: 0 88px;
+}
+
+/* --------------------------------------------------------------------------
+   Knapper
+   -------------------------------------------------------------------------- */
+
+.btn {
+  display: inline-block;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 17px;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  border-radius: 12px;
+  padding: 16px 40px;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.88;
+}
+
+.btn--sage {
+  background: var(--sage);
+  color: var(--white);
+}
+
+.btn--berry {
+  background: var(--berry);
+  color: var(--white);
+}
+
+/* --------------------------------------------------------------------------
+   Navbar
+   -------------------------------------------------------------------------- */
+
+.navbar {
+  background: var(--cream);
+  padding: 26px 0;
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar__logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.navbar__links {
+  display: flex;
+  gap: 40px;
+}
+
+.navbar__links a {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.navbar__links a:hover {
+  color: var(--sage);
+}
+
+/* --------------------------------------------------------------------------
+   Hero
+   -------------------------------------------------------------------------- */
+
+.hero {
+  position: relative;
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 23, 20, 0.5);
+}
+
+.hero__content {
+  position: relative;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 48px 24px;
+}
+
+.hero__title {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--white);
+}
+
+.hero__sub {
+  font-size: 22px;
+  color: var(--white);
+}
+
+/* --------------------------------------------------------------------------
+   Sektionstitler
+   -------------------------------------------------------------------------- */
+
+.section-title {
+  font-size: 48px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.section-sub {
+  margin-top: 12px;
+  font-size: 18px;
+  color: var(--gray);
+}
+
+/* --------------------------------------------------------------------------
+   Smagskort
+   -------------------------------------------------------------------------- */
+
+.flavors {
+  padding: 96px 0;
+}
+
+.flavors .section-sub {
+  margin-bottom: 48px;
+}
+
+.flavors__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.card {
+  background: var(--white);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.card__img {
+  height: 260px;
+  background-size: cover;
+  background-position: center;
+}
+
+.card__body {
+  padding: 20px 24px 24px;
+}
+
+.card__body h3 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.card__body p {
+  margin-top: 8px;
+  font-size: 16px;
+  color: var(--gray);
+}
+
+/* --------------------------------------------------------------------------
+   Om os
+   -------------------------------------------------------------------------- */
+
+.about {
+  padding: 24px 0 96px;
+}
+
+.about__inner {
+  display: flex;
+  align-items: center;
+  gap: 72px;
+}
+
+.about__photo {
+  flex: 0 0 560px;
+  height: 420px;
+  border-radius: 16px;
+  background-size: cover;
+  background-position: center;
+}
+
+.about__text {
+  flex: 1;
+}
+
+.about__text p {
+  margin-top: 24px;
+  font-size: 18px;
+  color: var(--gray);
+}
+
+.about__features {
+  list-style: none;
+  margin-top: 24px;
+}
+
+.about__features li {
+  position: relative;
+  padding-left: 24px;
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.about__features li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--sage);
+}
+
+/* --------------------------------------------------------------------------
+   Find os / kontakt
+   -------------------------------------------------------------------------- */
+
+.visit {
+  padding: 24px 0 96px;
+}
+
+.visit .section-sub {
+  margin-bottom: 48px;
+}
+
+.visit__inner {
+  display: flex;
+  gap: 88px;
+  align-items: flex-start;
+}
+
+.visit__info {
+  flex: 1;
+}
+
+.visit__info h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.visit__info h3 + p {
+  margin-bottom: 28px;
+  font-size: 18px;
+  color: var(--gray);
+}
+
+.visit__note {
+  font-size: 16px;
+  color: var(--gray);
+}
+
+.visit__form {
+  flex: 0 0 560px;
+  background: var(--white);
+  border-radius: 16px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.visit__form h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.visit__form label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.visit__form input,
+.visit__form textarea {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: var(--text);
+  background: var(--field);
+  border: 1px solid #D9D5CF;
+  border-radius: 8px;
+  padding: 13px 16px;
+  margin-bottom: 8px;
+}
+
+.visit__form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.visit__form button {
+  align-self: flex-start;
+  margin-top: 8px;
+  border-radius: 10px;
+  padding: 14px 32px;
+  font-size: 16px;
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+
+.footer {
+  background: var(--text);
+  padding: 40px 0;
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer__logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.footer__copy {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* --------------------------------------------------------------------------
+   Responsivt
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 1100px) {
+  .container {
+    padding: 0 32px;
+  }
+
+  .flavors__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about__inner,
+  .visit__inner {
+    flex-direction: column;
+  }
+
+  .about__photo {
+    flex: none;
+    width: 100%;
+  }
+
+  .visit__form {
+    flex: none;
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero__title {
+    font-size: 40px;
+  }
+
+  .hero__sub {
+    font-size: 18px;
+  }
+
+  .section-title {
+    font-size: 34px;
+  }
+
+  .flavors__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar__inner {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
